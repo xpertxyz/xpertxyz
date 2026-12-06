@@ -1,0 +1,159 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 360" width="1280" height="360" role="img" aria-label="XpertXYZ — Web, Mobile, TV, WebAR and Embedded Software Engineering Studio">
+  <defs>
+    <linearGradient id="heroBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#07090D" />
+      <stop offset="55%" stop-color="#0E1116" />
+      <stop offset="100%" stop-color="#141820" />
+    </linearGradient>
+    <radialGradient id="glowLeft" cx="15%" cy="20%" r="55%">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.18" />
+      <stop offset="55%" stop-color="#F59E0B" stop-opacity="0.04" />
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glowRight" cx="82%" cy="55%" r="40%">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="amberText" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FBBF24" />
+      <stop offset="100%" stop-color="#F59E0B" />
+    </linearGradient>
+    <pattern id="gridDots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.1" fill="#FFFFFF" fill-opacity="0.06" />
+    </pattern>
+  </defs>
+
+  <!-- Outer Frame -->
+  <rect width="1280" height="360" rx="20" fill="url(#heroBg)" />
+  <rect width="1280" height="360" rx="20" fill="url(#gridDots)" />
+  <rect width="1280" height="360" rx="20" fill="url(#glowLeft)" />
+  <rect width="1280" height="360" rx="20" fill="url(#glowRight)" />
+  <rect x="0.75" y="0.75" width="1278.5" height="358.5" rx="19.25" fill="none" stroke="#FFFFFF" stroke-opacity="0.09" stroke-width="1.5" />
+
+  <!-- Top Amber Hairline -->
+  <rect x="56" y="0" width="160" height="3" rx="1.5" fill="#F59E0B" />
+
+  <!-- Top Header Row -->
+  <g transform="translate(56, 36)">
+    <!-- Chevron Mark -->
+    <rect x="0" y="0" width="46" height="34" rx="8" fill="#161B22" stroke="#F59E0B" stroke-opacity="0.4" stroke-width="1.2" />
+    <g transform="translate(7, 6) scale(0.52)">
+      <path d="M26 6 L10 20 L26 34" fill="none" stroke="#F7F8F7" stroke-width="8" stroke-linecap="square" />
+      <path d="M38 6 L54 20 L38 34" fill="none" stroke="#F59E0B" stroke-width="8" stroke-linecap="square" />
+    </g>
+    <text x="60" y="24" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="800" letter-spacing="-0.4">
+      <tspan fill="#F7F8F7">Xpert</tspan><tspan fill="#F59E0B">XYZ</tspan>
+    </text>
+    <rect x="176" y="6" width="1" height="22" fill="#FFFFFF" fill-opacity="0.14" />
+    <text x="192" y="21.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" fill="#94A3B8" letter-spacing="0.8">
+      PRODUCT ENGINEERING STUDIO
+    </text>
+  </g>
+
+  <!-- Right Header Status Pill -->
+  <g transform="translate(972, 37)">
+    <rect width="252" height="32" rx="16" fill="#161B22" stroke="#FFFFFF" stroke-opacity="0.12" />
+    <circle cx="18" cy="16" r="4" fill="#22C55E" />
+    <text x="32" y="20.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" fill="#CBD5E1">
+      INDIA · AVAILABLE FOR PROJECTS
+    </text>
+  </g>
+
+  <!-- Left Headline & Subcopy -->
+  <text x="56" y="136" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="44" font-weight="800" letter-spacing="-1.2" fill="#F8FAFC">
+    Digital products engineered
+  </text>
+  <text x="56" y="186" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="44" font-weight="800" letter-spacing="-1.2">
+    <tspan fill="#F8FAFC">to ship across </tspan><tspan fill="url(#amberText)">every screen.</tspan>
+  </text>
+
+  <text x="56" y="226" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="17" font-weight="400" fill="#94A3B8">
+    Mobile, Web, Android TV, Desktop, WebAR &amp; IoT systems — built for real-world reliability.
+  </text>
+
+  <!-- KPI Stat Cards -->
+  <g transform="translate(56, 256)">
+    <!-- KPI 1 -->
+    <g transform="translate(0, 0)">
+      <rect width="188" height="68" rx="12" fill="#131720" stroke="#FFFFFF" stroke-opacity="0.09" />
+      <text x="18" y="30" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="800" fill="#F59E0B">10+ Years</text>
+      <text x="18" y="50" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#94A3B8">Production Craft</text>
+    </g>
+    <!-- KPI 2 -->
+    <g transform="translate(204, 0)">
+      <rect width="208" height="68" rx="12" fill="#131720" stroke="#FFFFFF" stroke-opacity="0.09" />
+      <text x="18" y="30" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="800" fill="#F8FAFC">7+ Stations</text>
+      <text x="18" y="50" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#94A3B8">Railway Deployments</text>
+    </g>
+    <!-- KPI 3 -->
+    <g transform="translate(428, 0)">
+      <rect width="248" height="68" rx="12" fill="#131720" stroke="#FFFFFF" stroke-opacity="0.09" />
+      <text x="18" y="30" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="800" fill="#F8FAFC">6 Surfaces</text>
+      <text x="18" y="50" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#94A3B8">iOS · Android · Web · TV · IoT</text>
+    </g>
+  </g>
+
+  <!-- Right Side: Multi-Surface Architecture Panel -->
+  <g transform="translate(768, 96)">
+    <rect width="456" height="228" rx="16" fill="#0B0E14" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="1.2" />
+    <!-- Panel Top Bar -->
+    <rect width="456" height="32" rx="16" fill="#141923" />
+    <rect y="16" width="456" height="16" fill="#141923" />
+    <line x1="0" y1="32" x2="456" y2="32" stroke="#FFFFFF" stroke-opacity="0.08" />
+    <circle cx="18" cy="16" r="4" fill="#EF4444" fill-opacity="0.7" />
+    <circle cx="32" cy="16" r="4" fill="#F59E0B" fill-opacity="0.7" />
+    <circle cx="46" cy="16" r="4" fill="#22C55E" fill-opacity="0.7" />
+    <text x="228" y="20" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#64748B">
+      xpertxyz://multi-surface-architecture
+    </text>
+
+    <!-- Connector Lines from Center Core (228, 130) -->
+    <path d="M228 130 L102 98" stroke="#F59E0B" stroke-opacity="0.45" stroke-width="1.5" stroke-dasharray="4 4" />
+    <path d="M228 130 L354 98" stroke="#F59E0B" stroke-opacity="0.45" stroke-width="1.5" stroke-dasharray="4 4" />
+    <path d="M228 130 L102 162" stroke="#F59E0B" stroke-opacity="0.45" stroke-width="1.5" stroke-dasharray="4 4" />
+    <path d="M228 130 L354 162" stroke="#F59E0B" stroke-opacity="0.45" stroke-width="1.5" stroke-dasharray="4 4" />
+
+    <!-- Center Core Hub -->
+    <g transform="translate(174, 108)">
+      <rect width="108" height="44" rx="10" fill="#1A202C" stroke="#F59E0B" stroke-width="1.5" />
+      <text x="54" y="20" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" fill="#F59E0B">SHARED CORE</text>
+      <text x="54" y="34" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" fill="#94A3B8">KMP · API · Sync</text>
+    </g>
+
+    <!-- Node 1: Mobile (Top Left) -->
+    <g transform="translate(20, 48)">
+      <rect width="168" height="50" rx="10" fill="#131822" stroke="#FFFFFF" stroke-opacity="0.12" />
+      <rect x="13" y="14" width="14" height="22" rx="2.5" fill="none" stroke="#F59E0B" stroke-width="1.5" />
+      <line x1="18" y1="32" x2="22" y2="32" stroke="#F59E0B" stroke-width="1.5" />
+      <text x="38" y="23" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5" font-weight="700" fill="#F1F5F9">Android &amp; iOS</text>
+      <text x="38" y="38" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" fill="#64748B">Compose · Native</text>
+    </g>
+
+    <!-- Node 2: Web & WebAR (Top Right) -->
+    <g transform="translate(268, 48)">
+      <rect width="168" height="50" rx="10" fill="#131822" stroke="#FFFFFF" stroke-opacity="0.12" />
+      <rect x="12" y="15" width="20" height="16" rx="2.5" fill="none" stroke="#F59E0B" stroke-width="1.5" />
+      <line x1="12" y1="21" x2="32" y2="21" stroke="#F59E0B" stroke-width="1.2" />
+      <text x="42" y="23" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5" font-weight="700" fill="#F1F5F9">Web &amp; WebAR</text>
+      <text x="42" y="38" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" fill="#64748B">React · Browser AR</text>
+    </g>
+
+    <!-- Node 3: TV & Kiosks (Bottom Left) -->
+    <g transform="translate(20, 162)">
+      <rect width="168" height="50" rx="10" fill="#131822" stroke="#FFFFFF" stroke-opacity="0.12" />
+      <rect x="12" y="14" width="22" height="15" rx="2" fill="none" stroke="#F59E0B" stroke-width="1.5" />
+      <line x1="18" y1="33" x2="28" y2="33" stroke="#F59E0B" stroke-width="1.5" />
+      <text x="42" y="23" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5" font-weight="700" fill="#F1F5F9">TV &amp; Signage</text>
+      <text x="42" y="38" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" fill="#64748B">Kiosk · 24/7 Offline</text>
+    </g>
+
+    <!-- Node 4: Embedded & IoT (Bottom Right) -->
+    <g transform="translate(268, 162)">
+      <rect width="168" height="50" rx="10" fill="#131822" stroke="#FFFFFF" stroke-opacity="0.12" />
+      <rect x="14" y="16" width="16" height="16" rx="2.5" fill="none" stroke="#F59E0B" stroke-width="1.5" />
+      <circle cx="22" cy="24" r="2.5" fill="#F59E0B" />
+      <text x="40" y="23" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5" font-weight="700" fill="#F1F5F9">IoT &amp; Hardware</text>
+      <text x="40" y="38" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" fill="#64748B">mDNS · Printers · ESP</text>
+    </g>
+  </g>
+</svg>

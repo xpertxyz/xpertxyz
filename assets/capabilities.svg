@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 328" width="1280" height="328" role="img" aria-label="XpertXYZ Core Engineering Capabilities">
+  <defs>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#131720" />
+      <stop offset="100%" stop-color="#0E1116" />
+    </linearGradient>
+  </defs>
+
+  <!-- Transparent outer canvas with 6 evenly spaced dark bento cards (3x2) -->
+  <!-- Card width: 408, height: 148, x-gap: 28, y-gap: 20 => 408*3 + 28*2 = 1224 + 56 = 1280 -->
+
+  <!-- Row 1, Col 1 -->
+  <g transform="translate(0, 4)">
+    <rect width="408" height="148" rx="16" fill="url(#cardBg)" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="1.2" />
+    <rect x="22" y="22" width="38" height="38" rx="10" fill="#F59E0B" fill-opacity="0.12" stroke="#F59E0B" stroke-opacity="0.35" />
+    <rect x="34" y="30" width="14" height="22" rx="2.5" fill="none" stroke="#F59E0B" stroke-width="1.7" />
+    <line x1="39" y1="48" x2="43" y2="48" stroke="#F59E0B" stroke-width="1.7" />
+    <text x="74" y="40" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="16.5" font-weight="700" fill="#F8FAFC">Mobile &amp; Multiplatform</text>
+    <text x="74" y="57" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#F59E0B">KOTLIN · KMP · COMPOSE · IOS</text>
+    <text x="22" y="90" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13.5" fill="#94A3B8">Native Android &amp; iOS apps with shared Kotlin</text>
+    <text x="22" y="111" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13.5" fill="#94A3B8">Multiplatform cores, offline SQLite &amp; smooth UI.</text>
+  </g>
+
+  <!-- Row 1, Col 2 -->
+  <g transform="translate(436, 4)">
+    <rect width="408" height="148" rx="16" fill="url(#cardBg)" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="1.2" />
+    <rect x="22" y="22" width="38" height="38" rx="10" fill="#F59E0B" fill-opacity="0.12" stroke="#F59E0B" stroke-opacity="0.35" />
+    <rect x="30" y="32" width="22" height="18" rx="2.5" fill="none" stroke="#F59E0B" stroke-width="1.7" />
+    <line x1="30" y1="38" x2="52" y2="38" stroke="#F59E0B" stroke-width="1.4" />
+    <text x="74" y="40" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="16.5" font-weight="700" fill="#F8FAFC">Web, SaaS &amp; Dashboards</text>
+    <text x="74" y="57" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#F59E0B">REACT · TYPESCRIPT · PHP · MYSQL</text>
+    <text x="22" y="90" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13.5" fill="#94A3B8">Fast, SEO-engineered web platforms, real-time</text>
+    <text x="22" y="111" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13.5" fill="#94A3B8">admin portals &amp; self-hostable SaaS backends.</text>
+  </g>
+
+  <!-- Row 1, Col 3 -->
+  <g transform="translate(872, 4)">
+    <rect width="408" height="148" rx="16" fill="url(#cardBg)" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="1.2" />
+    <rect x="22" y="22" width="38" height="38" rx="10" fill="#F59E0B" fill-opacity="0.12" stroke="#F59E0B" stroke-opacity="0.35" />
+    <rect x="30" y="31" width="22" height="15" rx="2" fill="none" stroke="#F59E0B" stroke-width="1.7" />
+    <line x1="36" y1="50" x2="46" y2="50" stroke="#F59E0B" stroke-width="1.7" />
+    <text x="74" y="40" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="16.5" font-weight="700" fill="#F8FAFC">TV, Kiosks &amp; Digital Signage</text>
+    <text x="74" y="57" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#F59E0B">ANDROID TV · KIOSK · SIGNAGE</text>
+    <text x="22" y="90" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13.5" fill="#94A3B8">24/7 offline-resilient displays, railway station</text>
+    <text x="22" y="111" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13.5" fill="#94A3B8">signage, live rate boards &amp; locked-down kiosks.</text>
+  </g>
+
+  <!-- Row 2, Col 1 -->
+  <g transform="translate(0, 172)">
+    <rect width="408" height="148" rx="16" fill="url(#cardBg)" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="1.2" />
+    <rect x="22" y="22" width="38" height="38" rx="10" fill="#F59E0B" fill-opacity="0.12" stroke="#F59E0B" stroke-opacity="0.35" />
+    <polygon points="41,30 51,36 51,46 41,52 31,46 31,36" fill="none" stroke="#F59E0B" stroke-width="1.7" />
+    <circle cx="41" cy="41" r="2.2" fill="#F59E0B" />
+    <text x="74" y="40" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="16.5" font-weight="700" fill="#F8FAFC">Browser-Native WebAR</text>
+    <text x="74" y="57" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#F59E0B">WEBAR · QR · STUDIO ANALYTICS</text>
+    <text x="22" y="90" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13.5" fill="#94A3B8">Instant image-tracked AR video playback on</text>
+    <text x="22" y="111" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13.5" fill="#94A3B8">printed albums &amp; frames—no app install needed.</text>
+  </g>
+
+  <!-- Row 2, Col 2 -->
+  <g transform="translate(436, 172)">
+    <rect width="408" height="148" rx="16" fill="url(#cardBg)" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="1.2" />
+    <rect x="22" y="22" width="38" height="38" rx="10" fill="#F59E0B" fill-opacity="0.12" stroke="#F59E0B" stroke-opacity="0.35" />
+    <rect x="33" y="33" width="16" height="16" rx="2.5" fill="none" stroke="#F59E0B" stroke-width="1.7" />
+    <circle cx="41" cy="41" r="2.5" fill="#F59E0B" />
+    <text x="74" y="40" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="16.5" font-weight="700" fill="#F8FAFC">IoT &amp; Hardware Systems</text>
+    <text x="74" y="57" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#F59E0B">ESP8266 · MDNS · PRINTERS · LAN</text>
+    <text x="22" y="90" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13.5" fill="#94A3B8">Software paired with thermal token printers,</text>
+    <text x="22" y="111" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13.5" fill="#94A3B8">wireless counter buttons &amp; NodeMCU telemetry.</text>
+  </g>
+
+  <!-- Row 2, Col 3 -->
+  <g transform="translate(872, 172)">
+    <rect width="408" height="148" rx="16" fill="url(#cardBg)" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="1.2" />
+    <rect x="22" y="22" width="38" height="38" rx="10" fill="#F59E0B" fill-opacity="0.12" stroke="#F59E0B" stroke-opacity="0.35" />
+    <path d="M35 35 L31 41 L35 47 M47 35 L51 41 L47 47 M43 33 L39 49" fill="none" stroke="#F59E0B" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="74" y="40" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="16.5" font-weight="700" fill="#F8FAFC">End-to-End Product Delivery</text>
+    <text x="74" y="57" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#F59E0B">UI/UX · ARCHITECTURE · FIELD OPS</text>
+    <text x="22" y="90" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13.5" fill="#94A3B8">From architecture and design systems to store</text>
+    <text x="22" y="111" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13.5" fill="#94A3B8">releases, white-label SaaS &amp; on-site rollout.</text>
+  </g>
+</svg>
